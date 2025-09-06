@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Farm Attendance</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Farm Attendance">
+  <link rel="apple-touch-icon" href="icon-192.svg">
+  <meta name="theme-color" content="#2e7d32">
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-leaf"></i> Farm Attendance & Payments</h1>
+    <div class="top-actions">
+      <button id="add-sample"><i class="fas fa-users"></i> Load Sample Data</button>
+      <button id="export-csv"><i class="fas fa-file-export"></i> Export CSV</button>
+      <button id="clear-all"><i class="fas fa-trash-alt"></i> Clear All</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="dashboard-header">
+      <div class="date-selector">
+        <label for="current-date"><i class="fas fa-calendar-alt"></i> Date:</label>
+        <input type="date" id="current-date" />
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="search-container">
+        <i class="fas fa-search search-icon"></i>
+        <input id="search" placeholder="Search worker by name..." />
+      </div>
+      <button id="new-worker-btn"><i class="fas fa-plus"></i> Add Worker</button>
+    </section>
+
+    <section id="worker-form" class="modal hidden">
+      <div class="modal-content">
+        <h3><i class="fas fa-user-plus"></i> Add New Worker</h3>
+        <div class="form-group">
+          <label for="w-name">Worker Name</label>
+          <input id="w-name" placeholder="Enter full name" autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label for="w-wage">Daily Wage (₹)</label>
+          <input id="w-wage" placeholder="e.g. 500" type="number" inputmode="numeric" pattern="[0-9]*" />
+        </div>
+        <div class="modal-actions">
+          <button id="cancel-worker">Cancel</button>
+          <button id="save-worker"><i class="fas fa-save"></i> Save Worker</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="workers-container">
+      <div class="workers-header">
+        <h2>Workers List</h2>
+        <div class="status-legend">
+          <span class="legend-item present-legend"><i class="fas fa-circle"></i> Present</span>
+          <span class="legend-item half-legend"><i class="fas fa-adjust"></i> Half Day</span>
+          <span class="legend-item absent-legend"><i class="fas fa-times-circle"></i> Absent</span>
+        </div>
+      </div>
+      <section id="workers-list">
+        <!-- worker rows inserted here -->
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p><i class="fas fa-wifi"></i> Works offline. All data stored locally on this device.</p>
+      <p class="copyright">© 2023 Farm Attendance App</p>
+      <button id="install-button" class="install-button" style="display: none;">
+        <i class="fas fa-download"></i> Install App
+      </button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

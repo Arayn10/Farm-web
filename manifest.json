@@ -1,0 +1,24 @@
+{
+  "name":"Farm Attendance",
+  "short_name":"FarmAtt",
+  "description":"Track farm worker attendance and payments",
+  "start_url":"./index.html",
+  "display":"standalone",
+  "orientation":"portrait",
+  "background_color":"#ffffff",
+  "theme_color":"#2e7d32",
+  "categories":["productivity", "business"],
+  "icons":[
+    {"src":"icon-192.svg","sizes":"192x192","type":"image/svg+xml","purpose":"any maskable"},
+    {"src":"icon-512.svg","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}
+  ],
+  "screenshots":[
+    {
+      "src":"screenshot.svg",
+      "sizes":"1080x1920",
+      "type":"image/svg+xml",
+      "platform":"narrow",
+      "label":"Farm Attendance App"
+    }
+  ]
+}

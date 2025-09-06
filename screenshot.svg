@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <!-- Background -->
+  <rect width="1080" height="1920" fill="#f5f5f5"/>
+  
+  <!-- Header -->
+  <rect width="1080" height="120" fill="#2e7d32"/>
+  <text x="540" y="75" font-family="Arial" font-size="48" fill="white" text-anchor="middle" dominant-baseline="middle">Farm Attendance</text>
+  
+  <!-- Date selector -->
+  <rect x="40" y="160" width="1000" height="80" rx="8" fill="white" stroke="#e0e0e0" stroke-width="2"/>
+  <text x="540" y="200" font-family="Arial" font-size="36" fill="#333" text-anchor="middle" dominant-baseline="middle">Today: June 5, 2023</text>
+  
+  <!-- Workers list -->
+  <g>
+    <!-- Worker 1 -->
+    <rect x="40" y="280" width="1000" height="120" rx="8" fill="white" stroke="#e0e0e0" stroke-width="2"/>
+    <text x="100" y="330" font-family="Arial" font-size="40" fill="#333" dominant-baseline="middle">Rahul Singh</text>
+    <circle cx="980" cy="330" r="30" fill="#4caf50"/>
+    <text x="980" y="330" font-family="Arial" font-size="24" fill="white" text-anchor="middle" dominant-baseline="middle">✓</text>
+    <text x="100" y="380" font-family="Arial" font-size="32" fill="#666" dominant-baseline="middle">₹350 paid</text>
+    
+    <!-- Worker 2 -->
+    <rect x="40" y="420" width="1000" height="120" rx="8" fill="white" stroke="#e0e0e0" stroke-width="2"/>
+    <text x="100" y="470" font-family="Arial" font-size="40" fill="#333" dominant-baseline="middle">Priya Patel</text>
+    <circle cx="980" cy="470" r="30" fill="#ff9800"/>
+    <text x="980" y="470" font-family="Arial" font-size="24" fill="white" text-anchor="middle" dominant-baseline="middle">½</text>
+    <text x="100" y="520" font-family="Arial" font-size="32" fill="#666" dominant-baseline="middle">₹200 paid</text>
+    
+    <!-- Worker 3 -->
+    <rect x="40" y="560" width="1000" height="120" rx="8" fill="white" stroke="#e0e0e0" stroke-width="2"/>
+    <text x="100" y="610" font-family="Arial" font-size="40" fill="#333" dominant-baseline="middle">Amit Kumar</text>
+    <circle cx="980" cy="610" r="30" fill="#f44336"/>
+    <text x="980" y="610" font-family="Arial" font-size="24" fill="white" text-anchor="middle" dominant-baseline="middle">✗</text>
+    <text x="100" y="660" font-family="Arial" font-size="32" fill="#666" dominant-baseline="middle">₹0 paid</text>
+  </g>
+  
+  <!-- Add worker button -->
+  <rect x="40" y="720" width="1000" height="80" rx="40" fill="#2e7d32"/>
+  <text x="540" y="760" font-family="Arial" font-size="36" fill="white" text-anchor="middle" dominant-baseline="middle">+ Add Worker</text>
+  
+  <!-- Status legend -->
+  <rect x="40" y="840" width="1000" height="120" rx="8" fill="white" stroke="#e0e0e0" stroke-width="2"/>
+  <text x="540" y="880" font-family="Arial" font-size="32" fill="#333" text-anchor="middle" dominant-baseline="middle">Status Legend</text>
+  
+  <circle cx="200" cy="930" r="20" fill="#4caf50"/>
+  <text x="200" y="930" font-family="Arial" font-size="16" fill="white" text-anchor="middle" dominant-baseline="middle">✓</text>
+  <text x="240" y="930" font-family="Arial" font-size="28" fill="#333" dominant-baseline="middle">Present</text>
+  
+  <circle cx="540" cy="930" r="20" fill="#ff9800"/>
+  <text x="540" y="930" font-family="Arial" font-size="16" fill="white" text-anchor="middle" dominant-baseline="middle">½</text>
+  <text x="580" y="930" font-family="Arial" font-size="28" fill="#333" dominant-baseline="middle">Half Day</text>
+  
+  <circle cx="880" cy="930" r="20" fill="#f44336"/>
+  <text x="880" y="930" font-family="Arial" font-size="16" fill="white" text-anchor="middle" dominant-baseline="middle">✗</text>
+  <text x="920" y="930" font-family="Arial" font-size="28" fill="#333" dominant-baseline="middle">Absent</text>
+</svg>
